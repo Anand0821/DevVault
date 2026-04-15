@@ -1,0 +1,31 @@
+.callout {
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border-left: 3px solid;
+}
+
+.tip    { background: #0d2137; border-color: #3b82f6; }
+.warn   { background: #1f1500; border-color: #f59e0b; }
+.danger { background: #1f0808; border-color: #ef4444; }
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.tip    .title { color: #93c5fd; }
+.warn   .title { color: #fcd34d; }
+.danger .title { color: #fca5a5; }
+
+.icon { font-size: 14px; }
+
+.body {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #9ca3af;
+}

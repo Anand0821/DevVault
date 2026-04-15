@@ -1,0 +1,16 @@
+.wrapper {
+  margin-bottom: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #2a2a3e;
+}
+
+.label {
+  background: #16162a;
+  border-bottom: 1px solid #2a2a3e;
+  padding: 6px 14px;
+  font-size: 11px;
+  color: #7a7a9a;
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 0.02em;
+}

@@ -1,0 +1,38 @@
+.notes {
+  padding: 28px 32px 48px;
+}
+
+.prose {
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: #c9d1d9;
+  margin-bottom: 18px;
+}
+
+.prose p {
+  margin: 0 0 10px;
+}
+
+.prose strong {
+  color: #e6edf3;
+  font-weight: 500;
+}
+
+.prose code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12.5px;
+  background: #21262d;
+  color: #79c0ff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  border: 1px solid #30363d;
+}
+
+.prose ul, .prose ol {
+  padding-left: 1.4em;
+  margin: 0 0 10px;
+}
+
+.prose li {
+  margin-bottom: 4px;
+}

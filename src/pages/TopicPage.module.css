@@ -1,0 +1,101 @@
+.page {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: #0d1117;
+}
+
+.header {
+  padding: 24px 32px 0;
+  border-bottom: 1px solid #21262d;
+  background: #0d1117;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.sectionPill {
+  font-size: 11px;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
+  padding: 2px 9px;
+  border-radius: 20px;
+  border: 1px solid;
+  letter-spacing: 0.04em;
+}
+
+.sep {
+  color: #30363d;
+  font-size: 14px;
+}
+
+.topicName {
+  font-family: 'Syne', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #e6edf3;
+}
+
+.desc {
+  font-size: 13px;
+  color: #484f58;
+  margin: 0 0 18px;
+  line-height: 1.5;
+}
+
+.tabBar {
+  display: flex;
+  gap: 2px;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  font-size: 13px;
+  font-family: inherit;
+  color: #8b949e;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+  margin-bottom: -1px;
+}
+
+.tab:hover {
+  color: #c9d1d9;
+}
+
+.activeTab {
+  color: #e6edf3;
+  border-bottom-color: #388bfd;
+}
+
+.tabIcon {
+  font-size: 14px;
+}
+
+.badge {
+  font-size: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  background: #388bfd22;
+  color: #79c0ff;
+  border: 1px solid #388bfd44;
+  padding: 1px 5px;
+  border-radius: 10px;
+}
+
+.body {
+  flex: 1;
+  overflow-y: auto;
+}
